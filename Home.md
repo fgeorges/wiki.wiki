@@ -4,8 +4,6 @@ Welcome to Florent's wiki!
 
 Pages:
 
+- [CSS](CSS)
 - [Data](Data)
-
-Area:
-
-- [Tmp](tmp/)
+- [DocBook](DocBook)
