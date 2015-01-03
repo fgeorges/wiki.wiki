@@ -1,5 +1,12 @@
 Some interesting links and notes about data.
 
+### Misc
+
+- The Economist's [Graphic detail](http://www.economist.com/blogs/graphicdetail)
+  (charts, maps and infographics): a new chart or map every working day,
+  interactive-data features and links to interesting sources of data around the
+  web.
+
 ### OECD
 
 - [Better Life Index](http://www.oecdbetterlifeindex.org/countries/belgium/)
