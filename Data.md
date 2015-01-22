@@ -6,6 +6,8 @@ Some interesting links and notes about data.
   (charts, maps and infographics): a new chart or map every working day,
   interactive-data features and links to interesting sources of data around the
   web.
+- NORSE's [Live Attacks](http://map.ipviking.com/), a live map showing network
+  attacks as they happen in the world.
 
 ### OECD
 
