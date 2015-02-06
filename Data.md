@@ -8,6 +8,9 @@ Some interesting links and notes about data.
   web.
 - NORSE's [Live Attacks](http://map.ipviking.com/), a live map showing network
   attacks as they happen in the world.
+- Some nice data-oriented visualizations [over there](http://visual.ly/).
+- Open data for [world cup](https://github.com/openfootball/world-cup)
+  statistics.  Could be interesting for a demo.
 
 ### OECD
 
