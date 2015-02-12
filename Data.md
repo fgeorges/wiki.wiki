@@ -11,6 +11,8 @@ Some interesting links and notes about data.
 - Some nice data-oriented visualizations [over there](http://visual.ly/).
 - Open data for [world cup](https://github.com/openfootball/world-cup)
   statistics.  Could be interesting for a demo.
+- DBpedia [download page](http://wiki.dbpedia.org/Downloads39) (caution: might
+  not be the most up-to-date page...), as a source for triple examples
 
 ### OECD
 
