@@ -1,5 +1,7 @@
 Some interesting links and notes about data.
 
+See also the page on [Semantics Technologies](Semantics).
+
 ### Misc
 
 - The Economist's [Graphic detail](http://www.economist.com/blogs/graphicdetail)

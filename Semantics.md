@@ -1,5 +1,7 @@
 Some interesting links and notes about Semantics Technologies.
 
+See also the page on [Data](Data).
+
 ### Ontologies
 
 - [BBC ontologies](http://www.bbc.co.uk/ontologies).
@@ -19,6 +21,12 @@ Some interesting links and notes about Semantics Technologies.
 Rule Interchange Format.
 
 - The Wikipedia [entry](https://en.wikipedia.org/wiki/Rule_Interchange_Format).
+
+### Linked Data
+
+- [W3C Data Activity](http://w3.org/2013/data/) - *Building the Web of Data*
+- [Linked Data Platform Working Group](http://w3.org/2012/ldp/wiki/Main_Page)
+- [Linked Data Platform](http://w3.org/TR/ldp/)
 
 ### Dynamic Semantic Publishing
 
