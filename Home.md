@@ -1,5 +1,3 @@
-## Wiki
-
 Welcome to Florent's wiki!
 
 Technology:

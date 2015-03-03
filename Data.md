@@ -2,7 +2,7 @@ Some interesting links and notes about data.
 
 See also the page on [Semantics Technologies](Semantics).
 
-### Misc
+## Misc
 
 - The Economist's [Graphic detail](http://www.economist.com/blogs/graphicdetail)
   (charts, maps and infographics): a new chart or map every working day,
@@ -16,7 +16,7 @@ See also the page on [Semantics Technologies](Semantics).
 - DBpedia [download page](http://wiki.dbpedia.org/Downloads39) (caution: might
   not be the most up-to-date page...), as a source for triple examples
 
-### OECD
+## OECD
 
 - [Better Life Index](http://www.oecdbetterlifeindex.org/countries/belgium/)
 - [Regional Well-Being](http://www.oecdregionalwellbeing.org/region.html#BE1)

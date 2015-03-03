@@ -1,5 +1,3 @@
-## Restaurants
-
-### London
+## London
 
 
