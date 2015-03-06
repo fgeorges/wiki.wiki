@@ -24,7 +24,7 @@ Rule Interchange Format.
 
 ## Linked Data
 
-- [W3C Data Activity](http://w3.org/2013/data/) - *Building the Web of Data*
+- W3C [Data Activity](http://w3.org/2013/data/) - *Building the Web of Data*
 - [Linked Data Platform Working Group](http://w3.org/2012/ldp/wiki/Main_Page)
 - [Linked Data Platform](http://w3.org/TR/ldp/)
 

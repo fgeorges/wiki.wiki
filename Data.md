@@ -2,6 +2,21 @@ Some interesting links and notes about data.
 
 See also the page on [Semantics Technologies](Semantics).
 
+## Standards
+
+Some links are on [Semantics Technologies](Semantics), for instance about linked
+data.
+
+- Blog post about
+  [Open Data Standards](https://www.linkedin.com/pulse/open-data-standards-steven-adler)
+  at W3C.
+- W3C [Data Activity](http://w3.org/2013/data/) - *Building the Web of Data*
+- Data on the Web Best Practices W3C
+  [working group](http://www.w3.org/2013/dwbp/wiki/Main_Page).
+- Data on the Web Best Practices
+  [Use Cases & Requirements](http://www.w3.org/TR/dwbp-ucr/).
+- [Data on the Web Best Practices](http://www.w3.org/TR/dwbp/) document.
+
 ## Misc
 
 - The Economist's [Graphic detail](http://www.economist.com/blogs/graphicdetail)
