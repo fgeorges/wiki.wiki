@@ -7,6 +7,8 @@ Technology:
 - [DocBook](DocBook)
 - [Hadoop](Hadoop)
 - [Javascript](Javascript)
+- [MarkLogic](MarkLogic)
+- [Pro](Pro)
 - [REST](REST)
 - [SVG](SVG)
 - [Semantics](Semantics)
