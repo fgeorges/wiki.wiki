@@ -1,4 +1,4 @@
-Some interesting links and notes about Javascript.
+Some interesting links and notes about MarkLogic.
 
 ## Logs and audit
 
