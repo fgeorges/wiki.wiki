@@ -3,6 +3,7 @@ Infos and links about CSS.
 ## General
 
 - Mozilla's [CSS Getting Started](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_Started) tutorial
+- Articles at [A List Apart](http://alistapart.com/articles), a very interesting and long-running magazine on web technologies, CSS and Javascript
 
 ## Box model
 
@@ -27,6 +28,7 @@ Tools:
 
 - [Free themes for Bootstrap](http://bootswatch.com/)
 - [Theme example](http://getbootstrap.com/examples/theme/)
+- [Bootstrap Magic](http://pikock.github.io/bootstrap-magic/app/index.html), an online Bootstrap theme editor
 
 ## Semantic UI
 

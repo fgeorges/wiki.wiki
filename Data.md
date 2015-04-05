@@ -30,6 +30,9 @@ data.
   statistics.  Could be interesting for a demo.
 - DBpedia [download page](http://wiki.dbpedia.org/Downloads39) (caution: might
   not be the most up-to-date page...), as a source for triple examples
+- Not sure, but keep an eye on the [School of Data](http://schoolofdata.org/)
+- [Real Impact Analytics](https://realimpactanalytics.com/en/approach), a Brussels'
+  Big Data and Visualization company for telco data.
 
 ## OECD
 
