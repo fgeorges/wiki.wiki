@@ -1,4 +1,5 @@
-Some interesting links and notes about MarkLogic.
+Some interesting links and notes about MarkLogic.  See also the page
+[NoSQL](NoSQL).
 
 ## Logs and audit
 
