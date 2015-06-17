@@ -8,6 +8,7 @@ Technology:
 - [Hadoop](Hadoop)
 - [Javascript](Javascript)
 - [MarkLogic](MarkLogic)
+- [NoSQL](NoSQL)
 - [Pro](Pro)
 - [REST](REST)
 - [SVG](SVG)
