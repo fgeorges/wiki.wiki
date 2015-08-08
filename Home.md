@@ -9,12 +9,16 @@ Technology:
 - [Javascript](Javascript)
 - [MarkLogic](MarkLogic)
 - [NoSQL](NoSQL)
-- [Pro](Pro)
 - [REST](REST)
 - [SVG](SVG)
 - [Semantics](Semantics)
 - [Smartlogic](Smartlogic)
+- [Unix](Unix)
 
 Personal:
 
 - [Restaurants](Restaurants)
+
+Pro:
+
+- [Pro](Pro)
