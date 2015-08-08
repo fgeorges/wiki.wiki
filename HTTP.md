@@ -1,0 +1,3 @@
+- [RequestBin](http://requestb.in/): *Inspect HTTP Requests*
+- [HTTPBin](http://httpbin.org/): *HTTP Request & Response Service*
+- [HTTPie](https://github.com/jkbrzt/httpie): *a CLI, cURL-like tool for humans*
