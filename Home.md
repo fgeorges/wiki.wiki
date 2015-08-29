@@ -6,6 +6,7 @@ Technology:
 - [Data](Data)
 - [DocBook](DocBook)
 - [Hadoop](Hadoop)
+- [HTTP](HTTP)
 - [Javascript](Javascript)
 - [MarkLogic](MarkLogic)
 - [NoSQL](NoSQL)
