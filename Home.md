@@ -1,3 +1,5 @@
+**Moved!** This wiki has been moved to Gitlab, at https://gitlab.com/fgeorges/wiki.
+
 Welcome to Florent's wiki!
 
 Technology:
